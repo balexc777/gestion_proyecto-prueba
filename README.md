@@ -1,0 +1,2 @@
+# gestion_proyecto-prueba
+esta es una prueba de gestion para ver como funciona github
